@@ -1,0 +1,49 @@
+{
+  "name": "dsh-plugin-memecub",
+  "version": "1.0.0",
+  "description": "Search Chinese 表情包 and English reaction memes, auto-place them into articles, or generate custom memes with AI in DeepSeek Harness.",
+  "license": "MIT",
+  "author": "Cyber Koi Limited (https://memecub.com)",
+  "homepage": "https://memecub.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liyupi/memecub.git"
+  },
+  "bugs": "https://github.com/liyupi/memecub/issues",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "mcp",
+    "agent-skill",
+    "meme",
+    "memes",
+    "biaoqingbao",
+    "reaction-images"
+  ],
+  "icon": "./assets/logo.svg",
+  "type": "module",
+  "main": "./dsh/index.js",
+  "exports": {
+    ".": "./dsh/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dsh",
+    "skills",
+    "locale",
+    "assets/logo.svg",
+    "assets/icon-180.png",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

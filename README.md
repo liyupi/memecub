@@ -15,6 +15,7 @@ English · [简体中文](README.zh-CN.md)
 [![Smithery](https://img.shields.io/badge/Smithery-memecub-1d1c1a?style=flat-square)](https://smithery.ai/servers/memecub/memecub)
 [![Remote MCP](https://img.shields.io/badge/remote_MCP-Streamable_HTTP-1d1c1a?style=flat-square)](#quick-start)
 [![npm](https://img.shields.io/npm/v/memecub?style=flat-square&color=1d1c1a)](https://www.npmjs.com/package/memecub)
+[![DSH Plugin](https://img.shields.io/npm/v/dsh-plugin-memecub?label=dsh-plugin&style=flat-square&color=1d1c1a)](https://www.npmjs.com/package/dsh-plugin-memecub)
 [![License: MIT](https://img.shields.io/badge/code-MIT-1d1c1a?style=flat-square)](LICENSE)
 
 </div>
@@ -75,6 +76,18 @@ gemini mcp add --transport http memecub https://memecub.com/mcp
 **Claude Desktop / claude.ai**: Settings → Connectors → Add custom connector → `https://memecub.com/mcp`
 
 **ChatGPT**: Settings → Apps & Connectors → Advanced → turn on developer mode, then create a connector with `https://memecub.com/mcp`
+
+**DeepSeek Harness (`dsh`)** (native plugin — mounts both the remote MCP server and the bundled Agent Skill):
+
+```bash
+dsh plugin add dsh-plugin-memecub
+```
+
+Or add the official custom plugin index in the DSH web UI (**Plugins → Experimental → Custom Plugin Index → Discover → Add Index**):
+
+```text
+https://memecub.com/dsh/index.json
+```
 
 Cherry Studio, Dify, n8n and other clients that take a remote MCP server work the same way. Step-by-step guides for each tool: [memecub.com/developers](https://memecub.com/developers).
 

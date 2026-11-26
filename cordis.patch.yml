@@ -1,0 +1,9 @@
+- insert:
+    - id: memecub-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: memecub
+        transport: streamable-http
+        url: https://memecub.com/mcp
+    - id: memecub-skill
+      name: 'dsh-plugin-memecub'

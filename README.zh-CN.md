@@ -15,6 +15,7 @@
 [![Smithery](https://img.shields.io/badge/Smithery-memecub-1d1c1a?style=flat-square)](https://smithery.ai/servers/memecub/memecub)
 [![远程 MCP](https://img.shields.io/badge/远程_MCP-Streamable_HTTP-1d1c1a?style=flat-square)](#快速开始)
 [![npm](https://img.shields.io/npm/v/memecub?style=flat-square&color=1d1c1a)](https://www.npmjs.com/package/memecub)
+[![DSH 插件](https://img.shields.io/npm/v/dsh-plugin-memecub?label=dsh-plugin&style=flat-square&color=1d1c1a)](https://www.npmjs.com/package/dsh-plugin-memecub)
 [![License: MIT](https://img.shields.io/badge/code-MIT-1d1c1a?style=flat-square)](LICENSE)
 
 </div>
@@ -75,6 +76,18 @@ gemini mcp add --transport http memecub https://memecub.com/mcp
 **Claude Desktop / claude.ai**：设置 → 连接器（Connectors）→ 添加自定义连接器 → `https://memecub.com/mcp`
 
 **ChatGPT**：设置 → 应用与连接器 → 高级设置，打开开发者模式，再创建连接器，地址填 `https://memecub.com/mcp`
+
+**DeepSeek Harness（`dsh`）**（原生插件，一键同时挂载远程 MCP 与内置 Agent Skill）：
+
+```bash
+dsh plugin add dsh-plugin-memecub
+```
+
+也可在 DSH 网页端 **插件 → 实验性插件 → 自定义插件索引 → 发现 → 添加索引源** 填入官方索引地址：
+
+```text
+https://memecub.com/dsh/index.json
+```
 
 Cherry Studio、Dify、n8n 等支持远程 MCP 的客户端同理。每款工具的图文教程见 [memecub.com/zh/developers](https://memecub.com/zh/developers)。
 
