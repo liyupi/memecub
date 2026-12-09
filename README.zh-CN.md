@@ -161,7 +161,7 @@ const { data } = await client.search({ q: "摸鱼", limit: 5 });
 
 ## 网站
 
-Agent 能用的表情包，在 [memecub.com/zh](https://memecub.com/zh) 上都能直接浏览：搜索、话题页、一键复制和下载，以及网页版 AI 配图。
+Agent 能用的表情包，在 [memecub.com/zh](https://memecub.com/zh) 上都能直接浏览：搜索、话题页、一键复制和下载，内置[免费无水印在线表情包加字器](https://memecub.com/zh/maker)（支持全站[空白梗图模板](https://memecub.com/zh/c/meme-templates)、[CC0 古典名画](https://memecub.com/zh/c/classic-art)与本地图片上传/粘贴），以及网页版 AI 配图和 AI 做表情包。
 
 | 首页 | 话题页 | Agent 接入 |
 |---|---|---|
