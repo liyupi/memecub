@@ -18,6 +18,8 @@
 [![DSH 插件](https://img.shields.io/npm/v/dsh-plugin-memecub?label=dsh-plugin&style=flat-square&color=1d1c1a)](https://www.npmjs.com/package/dsh-plugin-memecub)
 [![License: MIT](https://img.shields.io/badge/code-MIT-1d1c1a?style=flat-square)](LICENSE)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-liyupi-memecub-99f2a1d0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-liyupi-memecub-99f2a1d0)
+
 </div>
 
 ![丢进一篇文章，表情包自动配好：match_article 的真实输出](assets/demo-zh.png)
