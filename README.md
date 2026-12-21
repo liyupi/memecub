@@ -109,7 +109,7 @@ Then just ask:
 | `get_meme` | Full details for one image: license, source, author, credit line, tags |
 | `list_categories` | Library categories |
 
-You can try it without a key (20 searches a day per IP). Add `Authorization: Bearer <key>` (run `npx memecub login`, or create one at [memecub.com/dashboard](https://memecub.com/dashboard?tab=keys)) to use your credits: a free account gets 1,000 a month, a search costs 1, `match_article` costs 20 per image it places and `generate_meme` costs 500 per image (refunded if it fails). Plans and credit packs: [memecub.com/pricing](https://memecub.com/pricing).
+You can try it without a key (20 searches a day per IP). Add `Authorization: Bearer <key>` (run `npx memecub login`, or create one at [memecub.com/dashboard](https://memecub.com/dashboard?tab=keys)) to use your credits: a free account gets 500 a month, a search costs 1, `match_article` costs 20 per image it places and `generate_meme` costs 500 per image (refunded if it fails). Plans and credit packs: [memecub.com/pricing](https://memecub.com/pricing).
 
 ## Agent skill
 
@@ -182,7 +182,7 @@ Everything the agent sees is also browsable at [memecub.com](https://memecub.com
 
 ## FAQ
 
-**Is it free?** Browsing memecub.com is free, and so is light API use: 20 keyless searches a day, or 1,000 credits a month with a free account. Heavier use runs on [plans and credit packs](https://memecub.com/pricing).
+**Is it free?** Browsing memecub.com is free, and so is light API use: 20 keyless searches a day, or 500 credits a month with a free account. Heavier use runs on [plans and credit packs](https://memecub.com/pricing).
 
 **Can I use the images commercially?** Check `license.commercial_use` on each result. Memes collected from the web are `false`: copyright belongs to their creators and the source link is kept. Openly licensed images (CC0, public domain, CC BY and similar) are `true` and come with the credit line when the license needs one. Pass `commercial_only: true` (MCP) or `commercial=1` (REST) to get only those.
 

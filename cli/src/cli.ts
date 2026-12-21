@@ -28,7 +28,7 @@ Usage
 
 Credits
   search costs 1 credit, match costs 20 per image placed, generate costs 500 per image (refunded if it fails);
-  a free account gets 1,000 credits a month. Generated images go to your private library.
+  a free account gets 500 credits a month. Generated images go to your private library.
   Without signing in you get 20 searches a day. Plans and packs: https://memecub.com/pricing
 
 Environment
@@ -67,8 +67,17 @@ const apiUrl = process.env.MEMECUB_API_URL || stored.apiUrl || "https://memecub.
 const client = new MemecubClient(apiUrl, process.env.MEMECUB_API_KEY || stored.apiKey);
 
 function openBrowser(url: string): void {
+  let safe: string;
+  try {
+    const u = new URL(url);
+    if (u.protocol !== "http:" && u.protocol !== "https:") return;
+    safe = u.toString();
+    if (/[&|<>^%\r\n]/.test(safe)) return;
+  } catch {
+    return;
+  }
   const [bin, args] =
-    process.platform === "darwin" ? ["open", [url]] : process.platform === "win32" ? ["cmd", ["/c", "start", "", url]] : ["xdg-open", [url]];
+    process.platform === "darwin" ? ["open", [safe]] : process.platform === "win32" ? ["cmd", ["/c", "start", "", safe]] : ["xdg-open", [safe]];
   try {
     spawn(bin, args as string[], { stdio: "ignore", detached: true }).on("error", () => undefined).unref();
   } catch {
